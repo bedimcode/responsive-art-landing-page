@@ -1,0 +1,22 @@
+========== HEADER & NAV ==========
+✅.nav__logo
+Visual Art
+
+✅.nav__link
+HOME - PHOTOS - GALLERY - ABOUT US
+
+
+========== SECTION HOME ==========
+✅.home__subtitle 
+Visual Art
+
+✅.home__title
+THE ART <br> OF LINE
+
+A WALK <br> IN NATURE
+
+THE ART <br> OF GOOD
+
+✅.home__description
+The art includes both antique and modern 
+pieces that speak volumes just by looking at them.
